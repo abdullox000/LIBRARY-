@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142920832758",
+    "project_id": "prompta-e1cc5",
+    "storage_bucket": "prompta-e1cc5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142920832758:android:2bbb2a6ce1fbf964e67ed7",
+        "android_client_info": {
+          "package_name": "com.example.libroly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7Jcdvv6D1qHkijdGCt9IRLEaXM1-j3qY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
